@@ -1,0 +1,22 @@
+/* .container div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: row;
+}
+
+
+app-post {
+    flex: 0 0 30%;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: red;
+    margin: 2px;
+    border: 1px solid green;
+} */
+
+.container div{
+    display: grid;
+    grid-template-columns: repeat(3,1fr); /*3 element in one line next will go nextline*/
+    gap: 10px;
+}
